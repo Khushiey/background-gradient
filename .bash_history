@@ -14,3 +14,4 @@ npm run dev
 npm run dev -- --host
 git init
 git status
+cd My-project5
